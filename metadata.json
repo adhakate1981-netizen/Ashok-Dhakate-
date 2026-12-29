@@ -1,0 +1,6 @@
+{
+  "name": "AI HUB - Content Generator",
+  "description": "Soft-white AI Content Studio for generating Instagram captions, YouTube scripts, blog articles, stories, product descriptions, social posts, and ideas tailored by tone, length, and target audience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
